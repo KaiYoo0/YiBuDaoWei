@@ -1,0 +1,25 @@
+{
+  "name": "yibilian",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《一步到位》哈密顿路径解谜小游戏 — Web（Vite + TypeScript）",
+  "scripts": {
+    "dev": "vite",
+    "dev:host": "vite --host",
+    "build": "npm run validate:levels && vite build",
+    "build:core": "tsc -p tsconfig.core.json",
+    "validate:levels": "vitest run test/config/levels.test.ts",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:core": "vitest run test/core test/acceptance/tCases.mapping.test.ts",
+    "test:watch": "vitest",
+    "acceptance": "vitest run test/acceptance test/core test/config test/platform test/view/hint.test.ts test/view/adReward.test.ts test/view/pointerExtreme.test.ts"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
